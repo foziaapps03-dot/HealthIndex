@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — HealthIndex</title>
+<style>
+  :root{
+    --primary:#0B6E4F;
+    --primary-dark:#08543C;
+    --primary-light:#A9F2CE;
+    --bg:#FBFDF9;
+    --surface:#FFFFFF;
+    --ink:#191C1A;
+    --ink-soft:#414942;
+    --outline:#E2E8E4;
+    --radius:18px;
+  }
+
+  *{box-sizing:border-box;}
+
+  html,body{
+    margin:0;
+    padding:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .topbar{
+    background:var(--primary);
+    color:#fff;
+    padding:44px 20px 64px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+
+  .topbar::after{
+    content:"";
+    position:absolute;
+    bottom:-1px;
+    left:0;
+    right:0;
+    height:36px;
+    background:var(--bg);
+    border-radius:50% 50% 0 0 / 100% 100% 0 0;
+  }
+
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:rgba(255,255,255,0.14);
+    border:1px solid rgba(255,255,255,0.28);
+    padding:6px 16px;
+    border-radius:999px;
+    font-size:13px;
+    letter-spacing:0.03em;
+    margin-bottom:18px;
+  }
+
+  .badge svg{width:14px;height:14px;flex-shrink:0;}
+
+  .topbar h1{
+    margin:0 0 8px;
+    font-size:clamp(28px,5vw,38px);
+    font-weight:700;
+    letter-spacing:-0.01em;
+  }
+
+  .topbar p{
+    margin:0;
+    opacity:0.88;
+    font-size:15px;
+  }
+
+  .wrap{
+    max-width:760px;
+    margin:-24px auto 60px;
+    padding:0 20px;
+    position:relative;
+    z-index:2;
+  }
+
+  .card{
+    background:var(--surface);
+    border:1px solid var(--outline);
+    border-radius:var(--radius);
+    padding:32px 30px;
+    margin-bottom:20px;
+    box-shadow:0 1px 3px rgba(11,110,79,0.06);
+  }
+
+  .summary-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:14px;
+  }
+
+  .summary-item{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+    padding:16px;
+    background:var(--bg);
+    border:1px solid var(--outline);
+    border-radius:14px;
+  }
+
+  .summary-item .icon{
+    width:36px;
+    height:36px;
+    border-radius:10px;
+    background:var(--primary-light);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+  }
+
+  .summary-item .icon svg{width:19px;height:19px;color:var(--primary-dark);}
+
+  .summary-item strong{font-size:14.5px;}
+  .summary-item span{font-size:12.5px;color:var(--ink-soft);}
+
+  h2{
+    font-size:19px;
+    font-weight:700;
+    color:var(--primary-dark);
+    margin:0 0 12px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+
+  h2 .num{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:26px;
+    height:26px;
+    border-radius:8px;
+    background:var(--primary-light);
+    color:var(--primary-dark);
+    font-size:13px;
+    font-weight:700;
+    flex-shrink:0;
+  }
+
+  section p, section li{
+    color:var(--ink-soft);
+    font-size:15px;
+  }
+
+  section ul{
+    margin:8px 0 0;
+    padding-left:20px;
+  }
+
+  section li{margin-bottom:6px;}
+
+  section{margin-bottom:26px;}
+  section:last-child{margin-bottom:0;}
+
+  .divider{
+    height:1px;
+    background:var(--outline);
+    margin:26px 0;
+    border:none;
+  }
+
+  .callout{
+    background:var(--bg);
+    border-left:3px solid var(--primary);
+    border-radius:10px;
+    padding:14px 16px;
+    font-size:13.5px;
+    color:var(--ink-soft);
+  }
+
+  .updated{
+    text-align:center;
+    font-size:13px;
+    color:var(--ink-soft);
+    margin-top:28px;
+  }
+
+  footer{
+    text-align:center;
+    padding:30px 20px 50px;
+    font-size:13px;
+    color:var(--ink-soft);
+  }
+
+  footer a{color:var(--primary-dark); text-decoration:none; font-weight:600;}
+  footer a:hover{text-decoration:underline;}
+
+  @media (max-width:480px){
+    .card{padding:24px 20px;}
+    .topbar{padding:36px 16px 56px;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="badge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+      Privacy Policy
+    </div>
+    <h1>HealthIndex</h1>
+    <p>Your BMI stays on your device — always.</p>
+  </div>
+
+  <div class="wrap">
+
+    <div class="card">
+      <div class="summary-grid">
+        <div class="summary-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></div>
+          <strong>No data collection</strong>
+          <span>Nothing leaves your device</span>
+        </div>
+        <div class="summary-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+          <strong>Zero permissions</strong>
+          <span>No access requested</span>
+        </div>
+        <div class="summary-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v-6M6 20V10M18 20V4"/></svg></div>
+          <strong>Fully offline</strong>
+          <span>No internet connection used</span>
+        </div>
+        <div class="summary-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div>
+          <strong>No tracking</strong>
+          <span>No analytics or ad SDKs</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+
+      <section>
+        <h2><span class="num">1</span>Overview</h2>
+        <p>HealthIndex ("the App") is a BMI (Body Mass Index) calculator built with your privacy as the top priority. This policy explains — plainly — what the App does and does not do with your information.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">2</span>Data Collection</h2>
+        <p>HealthIndex does <strong>not</strong> collect, transmit, sell, or share any personal data. Every BMI calculation happens entirely and instantly on your own device. The height and weight values you enter are never recorded, logged, or sent anywhere.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">3</span>Permissions</h2>
+        <p>The App requests <strong>zero permissions</strong>. It does not ask for access to your internet connection, storage, camera, contacts, location, or any other device feature.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">4</span>Internet Access</h2>
+        <p>HealthIndex does not connect to the internet in any way. It is designed to work completely offline, from installation to everyday use.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">5</span>Local Storage</h2>
+        <p>The only information saved on your device is your Dark Mode / Light Mode preference, stored privately using Android's standard app storage. This setting:</p>
+        <ul>
+          <li>Never leaves your device</li>
+          <li>Is not shared with any third party</li>
+          <li>Is not used for analytics, advertising, or tracking of any kind</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">6</span>Third-Party Services</h2>
+        <p>HealthIndex does not integrate any third-party SDKs, analytics tools, advertising networks, or trackers. There are no ads in this app, and there never will be.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">7</span>Children's Privacy</h2>
+        <p>HealthIndex does not knowingly collect information from anyone, including children under 13 — because it does not collect any information from anyone at all.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">8</span>Changes to This Policy</h2>
+        <p>If this Privacy Policy is ever updated, the revised version will be published on this page and reflected within the app's Settings screen.</p>
+      </section>
+
+      <hr class="divider">
+
+      <section>
+        <h2><span class="num">9</span>Medical Disclaimer</h2>
+        <div class="callout">
+          This application is intended for informational and educational purposes only. BMI calculations are estimates and should not be considered medical advice. Consult a qualified healthcare professional for medical guidance.
+        </div>
+      </section>
+
+      <section style="margin-bottom:0;">
+        <h2><span class="num">10</span>Contact</h2>
+        <p>Questions about this Privacy Policy can be sent to: <strong>fozia.apps03@gmail.com</strong></p>
+      </section>
+
+    </div>
+
+    <p class="updated">Last updated:16 July 2026</p>
+
+  </div>
+
+  <footer>
+    © 2026 HealthIndex by <a href="#">foziidev</a> — Built for privacy, made to last.
+  </footer>
+
+</body>
+</html>
